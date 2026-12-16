@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "version": "1.5.2",
-  "publishedAt": "2026-11-25T21:24:32Z",
-  "releaseUrl": "https://github.com/zufarrizal/LiveFlowStudio-Releases/releases/tag/v1.5.2",
-  "checksumUrl": "https://github.com/zufarrizal/LiveFlowStudio-Releases/releases/download/v1.5.2/SHA256SUMS.txt",
+  "version": "1.5.3",
+  "publishedAt": "2026-12-16T17:43:44Z",
+  "releaseUrl": "https://github.com/zufarrizal/LiveFlowStudio-Releases/releases/tag/v1.5.3",
+  "checksumUrl": "https://github.com/zufarrizal/LiveFlowStudio-Releases/releases/download/v1.5.3/SHA256SUMS.txt",
   "assets": {
     "installer": {
-      "name": "LiveFlowStudio-Setup-1.5.2-x64.exe",
-      "url": "https://github.com/zufarrizal/LiveFlowStudio-Releases/releases/download/v1.5.2/LiveFlowStudio-Setup-1.5.2-x64.exe",
-      "size": 10888768,
-      "sha256": "6f7a8116b150a562eb0138572c23c06f270a196e295f58295d7beed0f234dbb5"
+      "name": "LiveFlowStudio-Setup-1.5.3-x64.exe",
+      "url": "https://github.com/zufarrizal/LiveFlowStudio-Releases/releases/download/v1.5.3/LiveFlowStudio-Setup-1.5.3-x64.exe",
+      "size": 11191755,
+      "sha256": "17215d2ddb76bca6241e5eeae23ddac6c708388928a79e763a7a6ee441ddba71"
     },
     "portable": {
-      "name": "LiveFlowStudio-1.5.2-windows-x64.zip",
-      "url": "https://github.com/zufarrizal/LiveFlowStudio-Releases/releases/download/v1.5.2/LiveFlowStudio-1.5.2-windows-x64.zip",
-      "size": 9116625,
-      "sha256": "0a85777a4d4d9c189a56d62d724b68d2c84aea3cc28daf3eed48fa721193325a"
+      "name": "LiveFlowStudio-1.5.3-windows-x64.zip",
+      "url": "https://github.com/zufarrizal/LiveFlowStudio-Releases/releases/download/v1.5.3/LiveFlowStudio-1.5.3-windows-x64.zip",
+      "size": 9419933,
+      "sha256": "32477a727bbf71372f0bd45460b5e1889695a6c1bdec2cd8a5c172b2212ffbae"
     }
   }
 }
